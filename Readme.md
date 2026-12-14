@@ -73,11 +73,11 @@ Commands used:
 ```bash
 aws sts get-caller-identity
 
-aws s3 ls s3://YOUR-BUCKET-NAME/
+aws s3 ls s3://aws-project-portfolio-bucket/
 
 mkdir -p ~/mywebsite
 
-aws s3 cp s3://YOUR-BUCKET-NAME/ ~/mywebsite/ --recursive
+aws s3 cp s3://aws-project-portfolio-bucket/ ~/mywebsite/ --recursive
 ```
 
 #### 7. Installed and Configured Nginx
@@ -111,7 +111,7 @@ Accessed the deployed application through the EC2 instance's public IPv4 address
 URL format:
 
 ```text
-http://YOUR-EC2-PUBLIC-IP
+http://13.228.70.7/
 ```
 
 ### Project Architecture
